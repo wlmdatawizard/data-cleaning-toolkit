@@ -159,23 +159,23 @@ Contains:
 
 ## Main Dashboard
 
-![alt text](screenshots/image-1.png)
+![Main Dashboard](screenshots/main_dashboard.png)
 ---
 
 ## Column Transformation Preview
 
 
-![alt text](screenshots/image-3.png)
+![Column Transformation Preview](screenshots/column_preview.png)
 ---
 
 ## Invalid Format Report
 
-![alt text](screenshots/image.png)
+![Invalid Format Report](screenshots/invalid_report.png)
 
 
 ## Export Reports
 
-![alt text](screenshots/image-2.png)
+![Export Reports](screenshots/export_reports.png)
 ---
 
 # Example Workflow
